@@ -46,7 +46,10 @@ jobs:
             const { owner, repo } = context.repo;
 
             const newComment = `
-            ## ASV Benchmarking
+            ## ASV Benchmarking TEST UPDATE
+
+            If printed in message in PR, PR uses its own version of this job.
+            If not printed in message in PR, it means PR uses main's version.
 
             <details>
               <summary>Benchmark Comparison Results</summary>
